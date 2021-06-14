@@ -3,7 +3,7 @@
 <p>Inicio del sprint: 15/06/2021</p>
 <p>Fin del sprint: 29/06/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
-<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/1">Milestone (Sprint N°4):</a></h2>
+<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/2">Milestone (Sprint N°4):</a></h2>
 <ul>Milestone (Sprint N°4):
 <li>issue #8 ABM Gastos</li>
 <li>issue #9 ABM Caja</li>
