@@ -42,16 +42,9 @@ Termine habitación y Empece con el Tipo de habitacion</li>
 <li>Terminar tipo de Habitacion</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <li>Sigo con los problemas del IDE aveces no muestra los cambios modficados</li>
-<h1>Retrospectiva</h1>
+<h2>Retrospectiva</h2>
 <h3>Bien</h3>
-<ul>
-<li></li>
-<li></li></ul>
 <h3>Mejorable</h3>
-<ul>
-<li> </li>
-</ul>
 <h3>Mejoras Concretas</h3>
-<ul>
-<li>.</li>
-</ul>
+<h2>Revision</h2>
+EL objetivo se alcanzo unicamente tendremos que acelerar la creacion de mas clases para poder llegar a tiempo con el trabajo
