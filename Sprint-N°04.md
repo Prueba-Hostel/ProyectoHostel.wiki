@@ -1,50 +1,47 @@
 <div class="markdown-body">
-                <p>Planificación para el día Viernes 31/05/2021, 20:00 hs</p>
-<p>Inicio del sprint: 31/05/2021</p>
-<p>Fin del sprint: 14/06/2021</p>
+                <p>Planificación para el día Lunes 14/06/2021, 20:00 hs</p>
+<p>Inicio del sprint: 15/06/2021</p>
+<p>Fin del sprint: 29/06/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/1">Milestone (Sprint N°4):</a></h2>
 <ul>Milestone (Sprint N°4):
-<li>issue #5 </li>
-<li>issue #6 </li>
+<li>issue #8 ABM Gastos</li>
+<li>issue #9 ABM Caja</li>
 </ul>
 <a href="https://github.com/Proyecto-Final-H/ProyectoHostel/issues">Product BackLog ISSUES Hostel</a>
 
-<h1>
-<a id="user-content-scrums-diarios" class="anchor" href="#scrums-diarios" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg>
-</a>Scrums diarios</h1>
+<h1>Scrums diarios</h1>
 <h2>Martes y jueves</h2>
 <p>Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes preguntas:</p>
 <p>¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?</p>
-<h3>
-<a id="user-content-mejoras-concretas" class="anchor" href="#mejoras-concretas" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Reunión día Jueves 03/06/2021</h3>
-<ul>
-<li>.
- ¿Que hicimos hasta el momento?: </li>
-Cree Clase Huesped.
-<li>.¿Que planeamos hacer en los próximos días?:Clase Crear modificar y  busqueda Habitacion</li>
-<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: estoy teniendo problema con el arquetipo</li>
+<h3>Reunión día Jueves 17/06/2021</h3>
+<li>.¿Que hicimos hasta el momento?: </li>
+<li>.¿Que planeamos hacer en los próximos días?:</li>
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: </li>
 </ul>
-<h3> Reunión día Jueves 08/06/2021</h3>
+<h3> Reunión día Martes 22/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>Se trabajo en la clase Habitacion </li>
+<li></li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Terminar habitacion</li>
+<li></li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li>Tengo algunos problemas con el Ide </li>
-<h3> Reunión día Jueves 10/06/2021</h3>
+<li> </li>
+<h3> Reunión día Jueves 24/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Termine habitación y Empece con el Tipo de habitacion</li>
+<li>.</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Terminar tipo de Habitacion</li>
+<li></li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li>Sigo con los problemas del IDE aveces no muestra los cambios modficados</li>
+<li></li>
+<h3> Reunión día Jueves 29/06/2021</h3>
+<li>.¿Que hicimos hasta el momento?:</li>
+<li>.</li>
+<li>.¿Que planeamos hacer en los próximos días?:</li>
+<li></li>
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
+<li></li>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-Se crearon las clases bien
 <h3>Mejorable</h3>
-Velocidad de trabajo (piedro mucho tiempo en que funcione el proyecto) y  no en codificar
 <h3>Mejoras Concretas</h3>
-Se completo el trabajo
 <h2>Revision</h2>
-EL objetivo se alcanzo unicamente tendremos que acelerar la creacion de mas clases para poder llegar a tiempo con el trabajo
