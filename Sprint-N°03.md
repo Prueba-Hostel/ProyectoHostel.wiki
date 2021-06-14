@@ -44,7 +44,10 @@ Termine habitación y Empece con el Tipo de habitacion</li>
 <li>Sigo con los problemas del IDE aveces no muestra los cambios modficados</li>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
+Se crearon las clases bien
 <h3>Mejorable</h3>
+Velocidad de trabajo (piedro mucho tiempo en que funcione el proyecto) y  no en codificar
 <h3>Mejoras Concretas</h3>
+Se completo el trabajo
 <h2>Revision</h2>
 EL objetivo se alcanzo unicamente tendremos que acelerar la creacion de mas clases para poder llegar a tiempo con el trabajo
