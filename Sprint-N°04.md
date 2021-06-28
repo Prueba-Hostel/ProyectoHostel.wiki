@@ -21,27 +21,27 @@
 </ul>
 <h3> Reunión día Martes 22/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li></li>
+<li>Cree la clase gastos </li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li></li>
+<li>Gastos baja y modificación</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li> </li>
+<li> Problemas en la ejecucion aveces no funciona</li>
 <h3> Reunión día Jueves 24/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>.</li>
+<li>.Gastos baja y Modificación</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li></li>
+<li>Crear Caja</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li></li>
-<h3> Reunión día Jueves 29/06/2021</h3>
+<li>Problemas en la ejecución a veces no funciona</li>
+<h3> Reunión día Jueves 28/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>.</li>
+<li>.Crear Clase Caja abm</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li></li>
+<li>Planear Próximo SPRINT</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li></li>
+<li><Problemas en la ejecución a veces no funciona/li>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
 <h3>Mejorable</h3>
 <h3>Mejoras Concretas</h3>
-<h2>Revision</h2>
+<h2>Revisión</h2>
