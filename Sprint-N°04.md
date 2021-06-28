@@ -24,18 +24,18 @@
 <li> Problemas en la ejecucion aveces no funciona</li>
 <h3> Reunión día Jueves 22/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>.Gastos baja y Modificación</li>
+Gastos baja y Modificación</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Crear Caja</li>
+Crear Caja</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 Problemas en la ejecución a veces no funciona
 <h3> Reunión día Jueves 24/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>.Crear Clase Caja alta</li>
+Crear Clase Caja alta</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Crear Clase Caja baja y modificación</li>
+Crear Clase Caja baja y modificación</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li><Problemas en la ejecución a veces no funciona </li>
+Problemas en la ejecución a veces no funciona </li>
 Problemas en la ejecución a veces no funciona
 <h3>Reunión día Jueves 28/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?: </li>
