@@ -28,7 +28,7 @@
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>Crear Caja</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li>Problemas en la ejecución a veces no funciona</li>
+Problemas en la ejecución a veces no funciona
 <h3> Reunión día Jueves 24/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 <li>.Crear Clase Caja alta</li>
@@ -36,14 +36,14 @@
 <li>Crear Clase Caja baja y modificación</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <li><Problemas en la ejecución a veces no funciona </li>
-
+Problemas en la ejecución a veces no funciona
 <h3>Reunión día Jueves 28/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?: </li>
 Crear Clase Caja baja y modificación
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Planear Próximo SPRINT</li>
+Planear Próximo SPRINT</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: </li>
-
+Problemas en la ejecución a veces no funciona
 </ul>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
