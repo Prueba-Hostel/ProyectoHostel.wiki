@@ -14,32 +14,36 @@
 <h2>Martes y jueves</h2>
 <p>Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes preguntas:</p>
 <p>¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?</p>
-<h3>Reunión día Jueves 17/06/2021</h3>
-<li>.¿Que hicimos hasta el momento?: </li>
-<li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: </li>
-</ul>
-<h3> Reunión día Martes 22/06/2021</h3>
+
+<h3> Reunión día Martes 17/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 <li>Cree la clase gastos </li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>Gastos baja y modificación</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <li> Problemas en la ejecucion aveces no funciona</li>
-<h3> Reunión día Jueves 24/06/2021</h3>
+<h3> Reunión día Jueves 22/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 <li>.Gastos baja y Modificación</li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>Crear Caja</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <li>Problemas en la ejecución a veces no funciona</li>
-<h3> Reunión día Jueves 28/06/2021</h3>
+<h3> Reunión día Jueves 24/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>.Crear Clase Caja abm</li>
+<li>.Crear Clase Caja alta</li>
+<li>.¿Que planeamos hacer en los próximos días?:</li>
+<li>Crear Clase Caja baja y modificación</li>
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
+<li><Problemas en la ejecución a veces no funciona </li>
+
+<h3>Reunión día Jueves 28/06/2021</h3>
+<li>.¿Que hicimos hasta el momento?: </li>
+Crear Clase Caja baja y modificación
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>Planear Próximo SPRINT</li>
-<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li><Problemas en la ejecución a veces no funciona/li>
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: </li>
+</ul>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
 <h3>Mejorable</h3>
