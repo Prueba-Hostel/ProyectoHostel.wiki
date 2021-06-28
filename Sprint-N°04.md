@@ -17,11 +17,11 @@
 
 <h3> Reunión día Martes 17/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-<li>Cree la clase gastos </li>
+Cree la clase gastos </li>
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-<li>Gastos baja y modificación</li>
+Gastos baja y modificación</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<li> Problemas en la ejecucion aveces no funciona</li>
+Problemas en la ejecucion aveces no funciona</li>
 <h3> Reunión día Jueves 22/06/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 Gastos baja y Modificación</li>
