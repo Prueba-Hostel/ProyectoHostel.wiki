@@ -47,6 +47,10 @@ Problemas en la ejecución a veces no funciona
 </ul>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
+Se van haciendo las Clases 
 <h3>Mejorable</h3>
+Le asigno mucho tiempo al trabajo y no adelanto lo necesario para el trabajo
 <h3>Mejoras Concretas</h3>
+Pude hacer el sprint completo
 <h2>Revisión</h2>
+Seguimos con problema en la cantidad de horas de trabajo/adelanto del proyecto
