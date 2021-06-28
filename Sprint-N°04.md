@@ -43,6 +43,7 @@ Crear Clase Caja baja y modificación
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>Planear Próximo SPRINT</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?: </li>
+
 </ul>
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
