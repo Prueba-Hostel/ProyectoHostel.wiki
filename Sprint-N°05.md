@@ -1,8 +1,8 @@
-Planificación para el día Lunes 14/06/2021, 20:00 hs
+Planificación para el día Lunes 29/06/2021, 20:00 hs
 
-Inicio del sprint: 1/07/2021
+Inicio del sprint: 29/06/2021
 
-Fin del sprint: 15/07/2021
+Fin del sprint: 12/07/2021
 
 Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.
 
