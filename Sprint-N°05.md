@@ -11,8 +11,8 @@ Milestone (Sprint N°5):
 issue # 6 Generar Calendario 
 issue # 7 Presentación de Calendario
 Product BackLog ISSUES Hostel
-Scrums diarios
-Martes y jueves
+<h1>Scrums diarios</h1>
+<h2>Martes y jueves</h2>
 Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes preguntas:
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
