@@ -8,8 +8,8 @@ Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.
 
 Milestone (Sprint N°5):
 Milestone (Sprint N°5):
-issue #
-issue #
+issue # 6 Generar Calendario 
+issue # 7 Presentación de Calendario
 Product BackLog ISSUES Hostel
 Scrums diarios
 Martes y jueves
@@ -17,39 +17,40 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-Reunión día Martes 17/0/2021
+Reunión día Jueves 1/07/2021
 .¿Que hicimos hasta el momento?:
-
+Empezar a trabajar con el calendario 
 .¿Que planeamos hacer en los próximos días?:
-
+Seguir con lo mismo
+.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+si
+Reunión día Jueves 6/07/2021
+.¿Que hicimos hasta el momento?:
+Calendarios editando 
+.¿Que planeamos hacer en los próximos días?:
+seguir
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-Reunión día Jueves 22/0/2021
+Reunión día Jueves 8/07/2021
 .¿Que hicimos hasta el momento?:
-
+Calenadrio 
 .¿Que planeamos hacer en los próximos días?:
-
+Vista del calendario 
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
-Reunión día Jueves 24/0/2021
+El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para no tener problema no voy a subir nada hasta que haga todo junto
+Reunión día Jueves 13/07/2021
 .¿Que hicimos hasta el momento?:
-
+Vista del calendario
 .¿Que planeamos hacer en los próximos días?:
-
+terminar con calendario
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
-Reunión día Jueves 28/0/2021
-.¿Que hicimos hasta el momento?:
-
-.¿Que planeamos hacer en los próximos días?:
-
-.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-
+El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para no tener problema no voy a subir nada hasta que haga todo junto
 Retrospectiva
 Bien
-
+Trabajando con tiempo
 Mejorable
-
+Necesito mas leer mas para trabajar y que me funcione. 
 Mejoras Concretas
 
 Revisión
+Estuvimos medios trabados por que el calendario esta muy relacionado con la reserva  y no pudimos resolver el funcionamiento del trabajo asi que no pudimos subir el trabajo hasta que no este funcionando.
