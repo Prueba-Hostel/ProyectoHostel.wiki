@@ -1,4 +1,4 @@
-Planificación para el día Lunes 29/06/2021, 20:00 hs
+``Planificación para el día Lunes 29/06/2021, 20:00 hs
 
 Inicio del sprint: 29/06/2021
 
@@ -38,7 +38,7 @@ Calenadrio
 Vista del calendario 
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para no tener problema no voy a subir nada hasta que haga todo junto
-Reunión día Jueves 13/07/2021
+Reunión día Jueves 13/07/2021``
 .¿Que hicimos hasta el momento?:
 Vista del calendario
 .¿Que planeamos hacer en los próximos días?:
