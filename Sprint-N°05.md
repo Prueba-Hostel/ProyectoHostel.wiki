@@ -17,28 +17,28 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-Reunión día Jueves 1/07/2021
+<h3>Reunión día Jueves 1/07/2021</h3>
 .¿Que hicimos hasta el momento?:
 Empezar a trabajar con el calendario 
 .¿Que planeamos hacer en los próximos días?:
 Seguir con lo mismo
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 si
-Reunión día Jueves 6/07/2021
+<h3>Reunión día Jueves 6/07/2021</h3>
 .¿Que hicimos hasta el momento?:
 Calendarios editando 
 .¿Que planeamos hacer en los próximos días?:
 seguir
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-Reunión día Jueves 8/07/2021
+<h3>Reunión día Jueves 8/07/2021</h3>
 .¿Que hicimos hasta el momento?:
 Calenadrio 
 .¿Que planeamos hacer en los próximos días?:
 Vista del calendario 
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para no tener problema no voy a subir nada hasta que haga todo junto
-Reunión día Jueves 13/07/2021``
+<h3>Reunión día Jueves 13/07/2021</h3>
 .¿Que hicimos hasta el momento?:
 Vista del calendario
 .¿Que planeamos hacer en los próximos días?:
