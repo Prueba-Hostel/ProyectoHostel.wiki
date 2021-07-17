@@ -44,7 +44,9 @@ Vista del calendario
 .¿Que planeamos hacer en los próximos días?:
 terminar con calendario
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para no tener problema no voy a subir nada hasta que haga todo junto
+El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para 
+no tener problema no voy a subir nada hasta que haga todo junto
+
 Retrospectiva
 Bien
 Trabajando con tiempo
