@@ -44,15 +44,15 @@ Vista del calendario
 .¿Que planeamos hacer en los próximos días?:
 terminar con calendario
 .¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
-El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para 
+<li>El calendario esta muy integrado junto con la reserva y tendria que empezar con ello para </li>
 no tener problema no voy a subir nada hasta que haga todo junto
-
-Retrospectiva
-Bien
+</ul>
+<h2>Retrospectiva</h2>
+<h3>Bien</h3>
 Trabajando con tiempo
-Mejorable
+<h3>Mejorable</h3>
 Necesito mas leer mas para trabajar y que me funcione. 
-Mejoras Concretas
+<h3>Mejoras Concretas</h3>
 
-Revisión
+<h2>Revisión</h2>
 Estuvimos medios trabados por que el calendario esta muy relacionado con la reserva  y no pudimos resolver el funcionamiento del trabajo asi que no pudimos subir el trabajo hasta que no este funcionando.
