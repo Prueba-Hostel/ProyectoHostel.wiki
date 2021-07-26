@@ -9,7 +9,7 @@
 <li>issue #5 ABM Reservas</li>
 Product BackLog ISSUES Hostel
 Scrums diarios
-<h2>Martes y jueves/<h2>
+<h2>Martes y jueves</h2>
 Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes preguntas:
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
