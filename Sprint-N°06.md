@@ -1,13 +1,12 @@
-Planificación para el día Lunes 29/06/2021, 20:00 hs
+<div class="markdown-body">
+<p>Planificación para el día Lunes 29/06/2021, 20:00 hs</p>
 
-Inicio del sprint: 15/07/2021
+<p>Inicio del sprint: 15/07/2021</p>
+<p>Fin del sprint: 29/07/2021</p>
+<p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
-Fin del sprint: 29/07/2021
-
-Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.
-
-Milestone (Sprint N°06):
-issue #5 ABM Reservas
+<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/6">Milestone (Sprint N°06):</a></h2>
+<li>issue #5 ABM Reservas</li>
 Product BackLog ISSUES Hostel
 Scrums diarios
 Martes y jueves
