@@ -23,19 +23,19 @@ Reserva
 conexiones con el calendario
 <h3>Reunión día Jueves 20/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Trabaje con la reserva para solucionar el problema con el calendario
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+seguir con lo mismo
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-
+si
 <h3>Reunión día Jueves 22/0/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+trabajando con la reserva sin poder subir 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+seguir con reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-
-<h3>Reunión día Jueves 28/0/2021</h3>
+si
+<h3>Reunión día Jueves 28/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
