@@ -9,44 +9,44 @@
 <li>issue #5 ABM Reservas</li>
 Product BackLog ISSUES Hostel
 Scrums diarios
-Martes y jueves
+<h2>Martes y jueves/<h2>
 Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes preguntas:
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-Reunión día Martes 15/07/2021
-.¿Que hicimos hasta el momento?:
+<h3>Reunión día Martes 15/07/2021</h3>
+<li>.¿Que hicimos hasta el momento?:</li>
 Empecé con la reserva que es necesario para poder subir el anterior sprint
-.¿Que planeamos hacer en los próximos días?:
+<li>.¿Que planeamos hacer en los próximos días?:</li>
 Reserva
-.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 conexiones con el calendario
-Reunión día Jueves 20/07/2021
-.¿Que hicimos hasta el momento?:
+<h3>Reunión día Jueves 20/07/2021</h3>
+<li>.¿Que hicimos hasta el momento?:</li>
 
-.¿Que planeamos hacer en los próximos días?:
+<li>.¿Que planeamos hacer en los próximos días?:</li>
 
-.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-Reunión día Jueves 22/0/2021
-.¿Que hicimos hasta el momento?:
+<h3>Reunión día Jueves 22/0/2021</h3>
+<li>.¿Que hicimos hasta el momento?:</li>
 
-.¿Que planeamos hacer en los próximos días?:
+<li>.¿Que planeamos hacer en los próximos días?:</li>
 
-.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-Reunión día Jueves 28/0/2021
-.¿Que hicimos hasta el momento?:
+<h3>Reunión día Jueves 28/0/2021</h3>
+<li>.¿Que hicimos hasta el momento?:</li>
 
-.¿Que planeamos hacer en los próximos días?:
+<li>.¿Que planeamos hacer en los próximos días?:</li>
 
-.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+<li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-Retrospectiva
-Bien
+<h2>Retrospectiva</h2>
+<h3>Bien</h3>
 
-Mejorable
+<h3>Mejorable</h3>
 
-Mejoras Concretas
+<h3>Mejoras Concretas</h3>
 
-Revisión
+<h2>Revisión</h2>
