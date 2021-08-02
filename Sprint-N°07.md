@@ -16,28 +16,28 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-<h3>Reunión día Martes 15/07/2021</h3>
+<h3>Reunión día Martes 1/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 20/07/2021</h3>
+<h3>Reunión día Jueves 5/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 22/0/2021</h3>
+<h3>Reunión día Jueves 9/0/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 28/07/2021</h3>
+<h3>Reunión día Jueves 12/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 
