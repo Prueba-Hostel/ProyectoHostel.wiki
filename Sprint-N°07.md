@@ -6,7 +6,8 @@
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/6">Milestone (Sprint N°06):</a></h2>
-<li>issue #5 ABM Reservas</li>
+<li>issue #5 ABM Reservas continuar </li>
+
 Product BackLog ISSUES Hostel
 Scrums diarios
 <h2>Martes y jueves</h2>
