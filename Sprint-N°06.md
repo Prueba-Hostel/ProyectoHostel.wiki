@@ -37,11 +37,12 @@ seguir con reserva
 si
 <h3>Reunión día Jueves 28/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
+Trabajar con las reservas
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-
+si no esta funcionando
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
 
