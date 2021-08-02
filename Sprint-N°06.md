@@ -45,9 +45,10 @@ Trabajar con las reservas
 si no esta funcionando
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-
+Estuve trabajando con la reserva mucho tiempo
 <h3>Mejorable</h3>
-
+Que no tenga tantos errores
 <h3>Mejoras Concretas</h3>
 
 <h2>Revisión</h2>
+No tengo el progreso que quisiera en el trabajo 
