@@ -7,6 +7,7 @@
 
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/6">Milestone (Sprint N°06):</a></h2>
 <li>issue #5 ABM Reservas continuar </li>
+<li>issue #10 ingreso de usuario </li>
 
 Product BackLog ISSUES Hostel
 Scrums diarios
