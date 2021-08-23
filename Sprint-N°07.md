@@ -37,19 +37,21 @@ No podemos hacer que funcione los estados de la reserva
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 12/07/2021</h3>
+<h3>Reunión día Jueves 12/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+reserva
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+Veremos si puedo resolver reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
 
 <h3>Mejorable</h3>
-
+Trabajo con el codigo
 <h3>Mejoras Concretas</h3>
 
 <h2>Revisión</h2>
+
+No pude Avanzar en el proyecto
