@@ -1,5 +1,5 @@
 <div class="markdown-body">
-<p>Planificación para el día Lunes 30/08/2021, 20:00 hs</p>
+<p>Planificación para el día Lunes 16/08/2021, 20:00 hs</p>
 
 <p>Inicio del sprint: 16/08/2021</p>
 <p>Fin del sprint: 30/08/2021</p>
