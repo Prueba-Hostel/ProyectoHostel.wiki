@@ -54,4 +54,4 @@ Trabajo con el codigo
 
 <h2>Revisión</h2>
 
-No pude Avanzar en el proyecto
+No pude Avanzar en el proyecto aunque le dedique mucho tiempo.
