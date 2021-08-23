@@ -1,11 +1,11 @@
 <div class="markdown-body">
 <p>Planificación para el día Lunes 30/08/2021, 20:00 hs</p>
 
-<p>Inicio del sprint: 1/08/2021</p>
-<p>Fin del sprint: 16/08/2021</p>
+<p>Inicio del sprint: 16/08/2021</p>
+<p>Fin del sprint: 30/08/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
-<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/7">Milestone (Sprint N°07):</a></h2>
+<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/8">Milestone (Sprint N°08):</a></h2>
 <li>issue #5 ABM Reservas continuar </li>
 <li>issue #10 ingreso de usuario </li>
 
@@ -16,28 +16,27 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-<h3>Reunión día Martes 1/08/2021</h3>
+<h3>Reunión día Martes 16/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando con Reserva
+Seguimos Trabajando con Reserva
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 Reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 5/08/2021</h3>
+<h3>Reunión día Jueves 19/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 Sigo con Reserva
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-Tratar de terminar reserva
+Estados reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-No podemos hacer que funcione los estados de la reserva
-<h3>Reunión día Jueves 9/08/2021</h3>
+<h3>Reunión día Jueves 23/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 12/07/2021</h3>
+<h3>Reunión día Jueves 26/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 
