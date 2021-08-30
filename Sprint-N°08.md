@@ -31,7 +31,7 @@ Estados reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <h3>Reunión día Jueves 23/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+reserva continua en trabajo
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
@@ -39,16 +39,18 @@ Estados reserva
 <h3>Reunión día Jueves 26/07/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
-
+Reseva funciona a medias tengo problemas con el ide 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+Solucionar problemas y continuar
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-
+Estuve trabajando muchos dias enteros 
 <h3>Mejorable</h3>
-
+el codigo no me funciona aveces
 <h3>Mejoras Concretas</h3>
 
 <h2>Revisión</h2>
+
+Tengo que mejorar en el avance lo antes posible
